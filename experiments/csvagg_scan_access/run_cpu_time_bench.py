@@ -29,6 +29,8 @@ def run(cmd, cpu):
         raise RuntimeError(
             f"missing timing/checksum from {full}:\nSTDOUT:\n{p.stdout}\nSTDERR:\n{p.stderr}"
         )
+    if not checksum:
+        raise RuntimeError(f"empty CHECKSUM from {full}")
     return {
         "wall": reported_wall,
         "child_cpu": after - before,
