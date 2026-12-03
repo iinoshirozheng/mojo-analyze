@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import json
+import math
 import os
 import resource
 import statistics
@@ -29,6 +30,8 @@ def run(cmd, cpu):
         raise RuntimeError(
             f"missing timing/checksum from {full}:\nSTDOUT:\n{p.stdout}\nSTDERR:\n{p.stderr}"
         )
+    if not math.isfinite(reported_wall) or reported_wall <= 0:
+        raise RuntimeError(f"invalid TIME_SECONDS from {full}: {reported_wall!r}")
     if not checksum:
         raise RuntimeError(f"empty CHECKSUM from {full}")
     return {
