@@ -23,8 +23,12 @@ def run(cmd, cpu):
     checksum = None
     for line in p.stdout.splitlines():
         if line.startswith("TIME_SECONDS:"):
+            if reported_wall is not None:
+                raise RuntimeError(f"duplicate TIME_SECONDS from {full}")
             reported_wall = float(line.split(":", 1)[1].strip())
         elif line.startswith("CHECKSUM:"):
+            if checksum is not None:
+                raise RuntimeError(f"duplicate CHECKSUM from {full}")
             checksum = line.split(":", 1)[1].strip()
     if reported_wall is None or checksum is None:
         raise RuntimeError(
