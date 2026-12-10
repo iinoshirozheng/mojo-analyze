@@ -10,6 +10,7 @@ Before each run, read and apply [RADAR_POLICY.md](RADAR_POLICY.md). Distinguish 
 
 | Date | Highlights | Research candidates |
 |---|---|---|
+| [2026-12-10](2026-12-10.md) | 16 evidence-limited entries: 12 repository profiles, Dec 8 nightly, HTTP/3, Hotloop tag/default discrepancy, ECS origins, compact data structures and image stencil; four broad searches failed | ARM64 region clocks; native-path oracle; compact dict boundaries; stencil parity |
 | [2026-12-03](2026-12-03.md) | 11 evidence-limited entries: eight repos, seven owners, two readings, Dec 3 nightly; ZeroTok, Z3, morca/dista, real-time artifact, cache and exclusivity contracts; four broad searches timed out | ARM64 region CPU clocks; BPE token oracle; Z3 ownership; Iceberg retry |
 | [2026-12-02](2026-12-02.md) | 14 evidence-limited entries: 10 README profiles across eight owners, three readings, Dec 1 nightly; Judgment, mjdi, cli_structs, TurboKod, Heapq, Safetensors, SymSpell, HTTP/2 stack; four broad searches timed out | ARM64 region CPU clocks; Heapq trace; Safetensors invalid header; mjdi compile-fail graph |
 | [2026-11-27](2026-11-27.md) | 19 entries: 13 README profiles across nine owners, five technical readings, Nov-26 nightly; stable guard spelling, nested-origin verification, Parquet/Arrow, FASTQ/compression, CLI, geometric algebra and mixed-language finance; four broad searches timed out | ARM64 region CPU clocks; FASTQ ownership oracle; CLI argument boundaries; geometric product |
