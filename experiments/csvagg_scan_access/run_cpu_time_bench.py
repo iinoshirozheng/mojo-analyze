@@ -88,6 +88,10 @@ def main():
     ap.add_argument("--warmup", type=int, default=2)
     ap.add_argument("--trials", type=int, default=30)
     ns = ap.parse_args()
+    if ns.warmup < 0:
+        ap.error("--warmup must be nonnegative")
+    if ns.trials < 1:
+        ap.error("--trials must be positive")
 
     allowed = sorted(os.sched_getaffinity(0))
     if not allowed:
