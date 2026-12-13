@@ -10,6 +10,7 @@ Before each run, read and apply [RADAR_POLICY.md](RADAR_POLICY.md). Distinguish 
 
 | Date | Highlights | Research candidates |
 |---|---|---|
+| [2026-12-13](2026-12-13.md) | 8 evidence-limited entries: six repos, six owners, Mojo 1.4/MAX 27.1 announcement vs package listing, PyroMojo upstream proposal, MojoSci PRNG, JSON tape, WebGPU and MojoBench; four broad searches failed | ARM64 region clocks; xoshiro oracle; JSON Pointer scope; assignment order |
 | [2026-12-12](2026-12-12.md) | 11 evidence-limited entries: eight repos, eight owners; nightly deployment explanation, tree-sitter corpus, Numax, RISC-V compiler and historical benchmark artifact; four broad searches failed | ARM64 region clocks; Cholesky residual; parser corpus; Scalar linspace oracle |
 | [2026-12-11](2026-12-11.md) | 14 evidence-limited entries: 11 repositories across 10 owners, Dec 10 nightly announcement vs public package discrepancy, audio DSP, legacy GEMM, sorting, C ABI and CERN HEP; four broad searches failed | ARM64 region clocks; sorting oracle; FFT parity; GEMM timing scope |
 | [2026-12-10](2026-12-10.md) | 16 evidence-limited entries: 12 repository profiles, Dec 8 nightly, HTTP/3, Hotloop tag/default discrepancy, ECS origins, compact data structures and image stencil; four broad searches failed | ARM64 region clocks; native-path oracle; compact dict boundaries; stencil parity |
