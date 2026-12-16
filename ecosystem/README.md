@@ -10,6 +10,7 @@ Before each run, read and apply [RADAR_POLICY.md](RADAR_POLICY.md). Distinguish 
 
 | Date | Highlights | Research candidates |
 |---|---|---|
+| [2026-12-16](2026-12-16.md) | 10 evidence-limited entries: seven repos, six owners, Dec 14–15 nightly and latency policy, native proof checker, Pion docket, EmberJson union, Dodo COPY, KMeans tolerance; four broad searches failed | ARM64 region clocks; JSON tail safety; latency policy replay; KMeans scale oracle |
 | [2026-12-15](2026-12-15.md) | 10 evidence-limited entries: seven repos/owners, Dec 14 staging status, Decimo division/radix, Create window sync, Moxi plotting, DuckDB ABI, Mojolearn result forms; four broad searches failed | ARM64 region clocks; BigInt oracle; viewport; typed nulls |
 | [2026-12-14](2026-12-14.md) | 9 evidence-limited entries: six repos, six owners, Dec 13 staging status, LBM GPU layout and SC26 portability, GEMM challenge, historical migration and mixed-language exercises; four broad searches failed | ARM64 region clocks; LBM layout parity; GEMM compile latency; SIMD tail oracle |
 | [2026-12-13](2026-12-13.md) | 8 evidence-limited entries: six repos, six owners, Mojo 1.4/MAX 27.1 announcement vs package listing, PyroMojo upstream proposal, MojoSci PRNG, JSON tape, WebGPU and MojoBench; four broad searches failed | ARM64 region clocks; xoshiro oracle; JSON Pointer scope; assignment order |
