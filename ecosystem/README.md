@@ -10,6 +10,7 @@ Before each run, read and apply [RADAR_POLICY.md](RADAR_POLICY.md). Distinguish 
 
 | Date | Highlights | Research candidates |
 |---|---|---|
+| [2026-12-20](2026-12-20.md) | 18 entries: 13 README profiles across 13 owners; Qhull, difpatch, APN, URL profiles, imaging, BLAS, ARM ISA report, memory contracts and GPU codegen reading; four broad searches failed | ARM64 region clocks; native JSON indexing; edit-distance oracle; hull parity |
 | [2026-12-19](2026-12-19.md) | 17 entries: 12 repos, 10 owners; Mojo 1.3/MAX 26.8 stable, Dec 18 nightly, hardware plugins, eBPF, Kiln wire format, numerical/graphics/bioinformatics; four broad searches failed | ARM64 region clocks; JSON indexing; 1.3 differential; Kiln oracle; SIMD scan |
 | [2026-12-16](2026-12-16.md) | 10 evidence-limited entries: seven repos, six owners, Dec 14–15 nightly and latency policy, native proof checker, Pion docket, EmberJson union, Dodo COPY, KMeans tolerance; four broad searches failed | ARM64 region clocks; JSON tail safety; latency policy replay; KMeans scale oracle |
 | [2026-12-15](2026-12-15.md) | 10 evidence-limited entries: seven repos/owners, Dec 14 staging status, Decimo division/radix, Create window sync, Moxi plotting, DuckDB ABI, Mojolearn result forms; four broad searches failed | ARM64 region clocks; BigInt oracle; viewport; typed nulls |
