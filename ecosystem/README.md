@@ -10,6 +10,7 @@ Before each run, read and apply [RADAR_POLICY.md](RADAR_POLICY.md). Distinguish 
 
 | Date | Highlights | Research candidates |
 |---|---|---|
+| [2026-12-26](2026-12-26.md) | 15 entries: 10 README profiles across eight owners, Forge beta, Dec 26 nightly, Pointer migration, Elixir AOT, sparse solvers, geometry, observability; four broad searches failed | ARM64 region clocks; prefix-XOR tail safety; pointer migration; sparse residual; worker-stack ABI |
 | [2026-12-21](2026-12-21.md) | 14 entries: 11 README profiles across 11 owners, ArgMojo 1.3 migration, Balsa validation, regex package and byte-length fix, graphics/FFI, dataframe and finance reading; four broad searches failed | ARM64 region clocks; mask-level JSON filtering; Optional find migration; Arrow slice oracle |
 | [2026-12-20](2026-12-20.md) | 18 entries: 13 README profiles across 13 owners; Qhull, difpatch, APN, URL profiles, imaging, BLAS, ARM ISA report, memory contracts and GPU codegen reading; four broad searches failed | ARM64 region clocks; native JSON indexing; edit-distance oracle; hull parity |
 | [2026-12-19](2026-12-19.md) | 17 entries: 12 repos, 10 owners; Mojo 1.3/MAX 26.8 stable, Dec 18 nightly, hardware plugins, eBPF, Kiln wire format, numerical/graphics/bioinformatics; four broad searches failed | ARM64 region clocks; JSON indexing; 1.3 differential; Kiln oracle; SIMD scan |
