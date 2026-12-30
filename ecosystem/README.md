@@ -10,6 +10,7 @@ Before each run, read and apply [RADAR_POLICY.md](RADAR_POLICY.md). Distinguish 
 
 | Date | Highlights | Research candidates |
 |---|---|---|
+| [2026-12-30](2026-12-30.md) | 18 entries: 13 README profiles, Dec 30 nightly cache-reset fail-closed, embedded retargeting, property testing, scientific ML, CSV and tooling; four broad searches failed | ARM64 clocks; alignment/SIMD remainder; shrink replay; CSV oracle |
 | [2026-12-29](2026-12-29.md) | 16 entries: 13 README profiles across nine owners; Dec 27 split iterator, ECCC weather kernels, Rune port, Dagr sum types and HPC deployment; evidence-limited discovery | ARM64 region clocks; split iterator parity; CSR oracle; wire compatibility |
 | [2026-12-26](2026-12-26.md) | 15 entries: 10 README profiles across eight owners, Forge beta, Dec 26 nightly, Pointer migration, Elixir AOT, sparse solvers, geometry, observability; four broad searches failed | ARM64 region clocks; prefix-XOR tail safety; pointer migration; sparse residual; worker-stack ABI |
 | [2026-12-21](2026-12-21.md) | 14 entries: 11 README profiles across 11 owners, ArgMojo 1.3 migration, Balsa validation, regex package and byte-length fix, graphics/FFI, dataframe and finance reading; four broad searches failed | ARM64 region clocks; mask-level JSON filtering; Optional find migration; Arrow slice oracle |
